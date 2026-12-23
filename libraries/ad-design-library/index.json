@@ -1,0 +1,463 @@
+{
+  "schema_version": "2.0",
+  "updated_at": "2026-12-21",
+  "total_verified_assets": 26,
+  "publications": {
+    "mishpacha": {
+      "trim_in": "8.375 x 10.5",
+      "bleed_in": 0.2,
+      "cmyk_dpi": 300,
+      "paywall_note": "Full Tishrei/Chanukah 5787 digital flipbooks require subscriber login."
+    },
+    "ami": {
+      "trim_in": "8.625 x 11.125",
+      "bleed_in": 0.25,
+      "cmyk_dpi": 300,
+      "paywall_note": "Returns HTTP 403 to automated fetches; full digital issues require subscriber login."
+    }
+  },
+  "entries": [
+    {
+      "id": "anelis-bizi-campaign",
+      "asset_path": "assets/anelis-bizi-campaign.jpg",
+      "client": "bizi campaign",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "anelis-dynamic-1",
+      "asset_path": "assets/anelis-dynamic-1.jpg",
+      "client": "dynamic 1",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "anelis-dynamic-2",
+      "asset_path": "assets/anelis-dynamic-2.jpg",
+      "client": "dynamic 2",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "anelis-era-billboard",
+      "asset_path": "assets/anelis-era-billboard.jpg",
+      "client": "ERA Plastic Surgery (Outdoor Headline)",
+      "agency": "The Anelis Group",
+      "window": "Flagship Campaign",
+      "category": "Medical / Luxury Aesthetics",
+      "tier": "Top-1% Headline Wit",
+      "twist": "8-word conceptual question: 'If you can't see a scar, was it ever there?'",
+      "typography": "Tight bold display serif over muted slate-teal field.",
+      "palette": [
+        "Muted slate teal",
+        "Warm ivory",
+        "Skin tone natural"
+      ],
+      "layout": "Left-heavy headline paired with calm unretouched editorial portrait on right.",
+      "copy_tone": "Clever, memorable, zero medical clichés."
+    },
+    {
+      "id": "anelis-era-spread",
+      "asset_path": "assets/anelis-era-spread.jpg",
+      "client": "ERA Plastic Surgery (Magazine Spread)",
+      "agency": "The Anelis Group",
+      "window": "Flagship Two-Page Spread",
+      "category": "Medical / Luxury Aesthetics",
+      "tier": "Top-1% Editorial Spread",
+      "twist": "Full-bleed architectural spa photography paired with crisp 4-word serif display ('Enter a Beautiful New ERA').",
+      "typography": "High-contrast serif display + clean geometric sans captioning.",
+      "palette": [
+        "Cool alabaster",
+        "Deep ocean teal",
+        "Warm stone"
+      ],
+      "layout": "Two-page magazine spread balancing one monumental room shot with three clean architectural insets.",
+      "copy_tone": "Understated clinical luxury."
+    },
+    {
+      "id": "anelis-infinity-land",
+      "asset_path": "assets/anelis-infinity-land.jpg",
+      "client": "Infinity Land Services",
+      "agency": "The Anelis Group",
+      "window": "Flagship Glossy Benchmark",
+      "category": "Real Estate & Private Advisory",
+      "tier": "Top-1% Typographic Powerhouse",
+      "twist": "Crosses out 6 real-estate excuses across a full-bleed cobalt page; zero photography.",
+      "typography": "Alternating heavy/thin all-caps grotesk with horizontal strikethrough rules + crisp 3-word positioning line ('TITLE WITHOUT STORIES').",
+      "palette": [
+        "Deep cobalt navy",
+        "Electric sky blue",
+        "Crisp white"
+      ],
+      "layout": "Full-bleed typographic field sliced by one clean horizontal white anchor band naming Founder & CEO.",
+      "copy_tone": "Dry, insider authority, zero sales begging."
+    },
+    {
+      "id": "anelis-manifest-branding",
+      "asset_path": "assets/anelis-manifest-branding.jpg",
+      "client": "manifest branding",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "anelis-manifest-teaser",
+      "asset_path": "assets/anelis-manifest-teaser.jpg",
+      "client": "Manifest (Full-Page Magazine Teaser)",
+      "agency": "The Anelis Group",
+      "window": "2024 to 2026 Portfolio Benchmark",
+      "category": "Education & Career",
+      "tier": "High-Contrast Editorial Ad",
+      "twist": "Minimalist 4-word question ('WHAT IF YOU COULD?') floating over stacked spectrum pills on deep plum.",
+      "typography": "Tall condensed all-caps sans paired with handwritten italic signature.",
+      "palette": [
+        "Deep plum",
+        "Coral",
+        "Gold",
+        "Violet"
+      ],
+      "layout": "Full-bleed dark editorial page facing dense magazine text.",
+      "copy_tone": "Aspirational without hype."
+    },
+    {
+      "id": "anelis-rabbi-wein-1",
+      "asset_path": "assets/anelis-rabbi-wein-1.jpg",
+      "client": "rabbi wein 1",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "anelis-rabbi-wein-2",
+      "asset_path": "assets/anelis-rabbi-wein-2.jpg",
+      "client": "rabbi wein 2",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "anelis-th-interiors-1",
+      "asset_path": "assets/anelis-th-interiors-1.jpg",
+      "client": "TH Interiors (Couch Monkeys)",
+      "agency": "The Anelis Group",
+      "window": "Flagship Glossy Full Page",
+      "category": "Luxury Home & Interiors",
+      "tier": "Top-1% White-Space Wit",
+      "twist": "Kids in rainboots jumping on a luxury velvet sofa floating on pure gallery white.",
+      "typography": "Quiet centered serif monogram ('TH') + crisp 2-line rhyming serif headline ('Five little monkeys jumping on the couch, it won't make a mess for that we can vouch.').",
+      "palette": [
+        "Pure gallery white",
+        "Slate charcoal",
+        "Primary rainboot accents"
+      ],
+      "layout": "Generous white margins, floating studio cutout, tiny 2-column hairline footer.",
+      "copy_tone": "Playful, warm, community-family fluent without ever looking cheap."
+    },
+    {
+      "id": "anelis-th-interiors-2",
+      "asset_path": "assets/anelis-th-interiors-2.jpg",
+      "client": "TH Interiors (Crayon Cape)",
+      "agency": "The Anelis Group",
+      "window": "Flagship Glossy Full Page",
+      "category": "Luxury Home & Interiors",
+      "tier": "Top-1% Series Discipline",
+      "twist": "Repeatable campaign grammar: same monogram, same white space, fresh child-and-chair studio wit.",
+      "typography": "Consistent editorial serif headline + whisper-quiet contact block.",
+      "palette": [
+        "Pure gallery white",
+        "Warm dove gray",
+        "Ink black"
+      ],
+      "layout": "Centered symmetrical print-page poise.",
+      "copy_tone": "Consistent brand voice across multi-issue placements."
+    },
+    {
+      "id": "anelis-wemadeit-1",
+      "asset_path": "assets/anelis-wemadeit-1.jpg",
+      "client": "wemadeit 1",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "anelis-wemadeit-2",
+      "asset_path": "assets/anelis-wemadeit-2.jpg",
+      "client": "wemadeit 2",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "anelis-zuug-1",
+      "asset_path": "assets/anelis-zuug-1.jpg",
+      "client": "zuug 1",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "anelis-zuug-2",
+      "asset_path": "assets/anelis-zuug-2.jpg",
+      "client": "zuug 2",
+      "agency": "The Anelis Group",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "blmg-49gates-print",
+      "asset_path": "assets/blmg-49gates-print.jpg",
+      "client": "49gates print",
+      "agency": "Bottom Line Marketing Group (BLMG)",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "blmg-aas-print-ad",
+      "asset_path": "assets/blmg-aas-print-ad.png",
+      "client": "Adopt A Shadchan",
+      "agency": "Bottom Line Marketing Group (BLMG)",
+      "window": "2026 Glossy Print Campaign",
+      "category": "Community Philanthropy",
+      "tier": "Top-1% Conceptual Studio Craft",
+      "twist": "3D sculpted building blocks topped with wine flutes and ring box on deep aubergine.",
+      "typography": "Heavy condensed retro-editorial serif ('Building Toward Bashert') + tight bold sans subhead ('Ideas are easy. Real shidduchim aren't.').",
+      "palette": [
+        "Deep aubergine plum",
+        "Sage teal",
+        "Soft lavender",
+        "Warm ivory"
+      ],
+      "layout": "Dramatic dark field with generous negative space and crisp dual-tone bottom CTA bar.",
+      "copy_tone": "Witty, unsentimental, adult-to-adult honesty."
+    },
+    {
+      "id": "blmg-krm-rh-2026",
+      "asset_path": "assets/blmg-krm-rh-2026.jpg",
+      "client": "Kupath Rabbi Meir Baal Haness (Kolel Polin)",
+      "agency": "Bottom Line Marketing Group (BLMG)",
+      "window": "Rosh Hashanah 5787 (September 2026)",
+      "category": "Philanthropy / Mosdos",
+      "tier": "Top-1% Studio Tabletop Craft",
+      "twist": "Places the iconic yellow pushka in a sterling filigree holder right among Rosh Hashanah simanim.",
+      "typography": "Bold condensed Hebrew display + light editorial serif English body + warm yellow URL pill.",
+      "palette": [
+        "Cerulean teal",
+        "Pushka yellow",
+        "Marble ivory",
+        "Pomegranate red"
+      ],
+      "layout": "65% upper studio tabletop photograph + calm left-text / right-CTA bottom band.",
+      "copy_tone": "Three-beat cadence ('The apple. The honey. The pomegranate. And at the center of it all... Tzedakah.')."
+    },
+    {
+      "id": "blmg-masechta-succah-2026",
+      "asset_path": "assets/blmg-masechta-succah-2026.png",
+      "client": "Dirshu Amud HaYomi & Laniado 50th Anniversary Gala",
+      "agency": "Bottom Line Marketing Group (BLMG) / Physical Spread",
+      "window": "October 2026 Physical Magazine Spread",
+      "category": "Torah Institutions & Healthcare Gala",
+      "tier": "Verified Physical Glossy Spread",
+      "twist": "Two real October 2026 facing full-page ads: sunlit sukkah editorial photo (left) vs. royal navy & metallic-gold architectural line illustration (right).",
+      "typography": "Classical serif display ('Masechta Succah') with decorative Hebrew frame; tracked uppercase sans on navy gala page.",
+      "palette": [
+        "Warm parchment",
+        "Oxblood burgundy",
+        "Royal navy",
+        "Metallic gold"
+      ],
+      "layout": "Asymmetric 40/60 column-over-photo (left) and framed gala card-in-navy (right).",
+      "copy_tone": "Dignified institutional gravitas."
+    },
+    {
+      "id": "blmg-realtime-card",
+      "asset_path": "assets/blmg-realtime-card.png",
+      "client": "realtime card",
+      "agency": "Bottom Line Marketing Group (BLMG)",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "blmg-torah-umesorah",
+      "asset_path": "assets/blmg-torah-umesorah.jpg",
+      "client": "torah umesorah",
+      "agency": "Bottom Line Marketing Group (BLMG)",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "blmg-united-refuah",
+      "asset_path": "assets/blmg-united-refuah.jpg",
+      "client": "united refuah",
+      "agency": "Bottom Line Marketing Group (BLMG)",
+      "window": "Verified Agency Portfolio",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "cc-camp-hillel-2026",
+      "asset_path": "assets/cc-camp-hillel-2026.webp",
+      "client": "camp hillel 2026",
+      "agency": "Creative Chinuch",
+      "window": "2026 Campaign",
+      "category": "Brand Identity & Print Collateral",
+      "tier": "Verified Library Reference",
+      "twist": "Real Orthodox agency brand/print execution saved for typography, color, and layout calibration.",
+      "typography": "Agency-grade serif/grotesk hierarchy",
+      "palette": [
+        "Brand-specific"
+      ],
+      "layout": "Clean print/editorial grid",
+      "copy_tone": "Community-native"
+    },
+    {
+      "id": "cc-print-campaign-1",
+      "asset_path": "assets/cc-print-campaign-1.webp",
+      "client": "Amud Yomi Chabad (Maseches Sukkah)",
+      "agency": "Creative Chinuch",
+      "window": "November 2026 Print Campaign",
+      "category": "Torah & Community Publishing",
+      "tier": "Top-1% Poetic Restraint",
+      "twist": "Soft-focus warm daylight photography of sukkah greenery with a single minimal hairline emblem lockup.",
+      "typography": "Thin editorial serif paired with fine circular monogram and vertical hairline divider.",
+      "palette": [
+        "Warm ivory mist",
+        "Olive sage",
+        "Charcoal ink"
+      ],
+      "layout": "90% atmospheric negative space, 10% surgical typographic lockup.",
+      "copy_tone": "Whisper-quiet authority."
+    },
+    {
+      "id": "cc-print-campaign-2",
+      "asset_path": "assets/cc-print-campaign-2.webp",
+      "client": "Amud Yomi Chabad (Maseches Beitzah)",
+      "agency": "Creative Chinuch",
+      "window": "November 2026 Print Campaign",
+      "category": "Torah & Community Publishing",
+      "tier": "Top-1% Monochrome Drama",
+      "twist": "High-contrast black-and-white tallis & sefer photography with crisp white hairline lockup.",
+      "typography": "Minimalist white serif over deep ink blacks.",
+      "palette": [
+        "True ink black",
+        "Silver gray",
+        "Pure white"
+      ],
+      "layout": "Full-bleed atmospheric monochrome plate.",
+      "copy_tone": "Timeless reverence."
+    }
+  ]
+}

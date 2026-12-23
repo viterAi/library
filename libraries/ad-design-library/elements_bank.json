@@ -1,0 +1,1192 @@
+{
+  "schema_version": "1.0-einfall-elements",
+  "updated_at": "2026-12-23T07:26:00Z",
+  "buckets": [
+    "image_direction",
+    "design_factors",
+    "typography",
+    "copy_mechanics",
+    "color_ink"
+  ],
+  "total_elements": 101,
+  "elements": [
+    {
+      "element_id": "EL-IMG-01",
+      "bucket": "image_direction",
+      "name": "Candid Domestic Absurdity in Luxury Room",
+      "mechanism": "Shoot an unposed, slightly chaotic everyday human moment inside an impeccably art-directed architectural space so real life collides with luxury.",
+      "source_ad_ids": [
+        "anelis-th-interiors-1",
+        "anelis-th-interiors-2"
+      ],
+      "originality_score": 96,
+      "how_to_recombine_for_viter": "Place a sharp, impeccably dressed advisor or family table in an absurdly over-complicated paper/gadget predicament that resolves cleanly in one glance."
+    },
+    {
+      "element_id": "EL-IMG-02",
+      "bucket": "image_direction",
+      "name": "Tactile Physical Rube-Goldberg Desk Machine",
+      "mechanism": "Hand-built physical miniature apparatus made of matte wood, brass, paper, and real office hardware photographed with crisp directional studio light — zero CGI sheen.",
+      "source_ad_ids": [
+        "int-kylebean-tactile",
+        "dandad-havaianas-summer"
+      ],
+      "originality_score": 97,
+      "how_to_recombine_for_viter": "Build a charming, tactile physical diorama showing a comically tangled analog-to-digital contraption simplifying into one calm, crisp result on paper."
+    },
+    {
+      "element_id": "EL-IMG-03",
+      "bucket": "image_direction",
+      "name": "Frame-Breaking Physical Prop Intervention",
+      "mechanism": "A real physical tool (highlighter, pencil, shredded paper) crosses the outer white margin into the archival/editorial photograph to annotate the hidden truth inside.",
+      "source_ad_ids": [
+        "cannes-stabilo-highlight",
+        "cannes-mcbanksy",
+        "cannes-vw-pencil"
+      ],
+      "originality_score": 98,
+      "how_to_recombine_for_viter": "Let a real physical editorial mark — a red grease-pencil circle, highlighter stroke, or torn kraft-paper tab — break the photo border to spotlight the one thing that matters."
+    },
+    {
+      "element_id": "EL-IMG-04",
+      "bucket": "image_direction",
+      "name": "Surreal Human Scale & Multi-Figure Choreography",
+      "mechanism": "Multiply or stack real people in an impossible deadpan architectural formation shot on overcast 35mm film so the absurdity feels documentary-real.",
+      "source_ad_ids": [
+        "dandad-times-busy-year",
+        "dandad-wwf-poachers"
+      ],
+      "originality_score": 95,
+      "how_to_recombine_for_viter": "Stage an impossible, deadpan human-scale scene (e.g., a towering stack of paper/manuals in a serene study) shot like a real editorial photograph."
+    },
+    {
+      "element_id": "EL-IMG-05",
+      "bucket": "image_direction",
+      "name": "Silver-Gelatin / Box Diorama Collage",
+      "mechanism": "Monochrome or muted-tonal shadow-box diorama with floating physical artifacts, fine silver-halide grain, and dramatic museum-vitrine depth.",
+      "source_ad_ids": [
+        "int-amsterdam-diorama-2026",
+        "int-liza-collage-2025"
+      ],
+      "originality_score": 94,
+      "how_to_recombine_for_viter": "Use archival halftone/risograph editorial collage on warm tinted paper stock to create an unmistakable D&AD-grade print poster."
+    },
+    {
+      "element_id": "EL-IMG-06",
+      "bucket": "image_direction",
+      "name": "Deadpan Visual Substitution in Public Scene",
+      "mechanism": "Replace one universal modern object (a smartphone, a cereal flake) with an unexpected physical twin inside a candid golden-hour street scene.",
+      "source_ad_ids": [
+        "cannes-kitkat-2025",
+        "dandad-havaianas-summer"
+      ],
+      "originality_score": 96,
+      "how_to_recombine_for_viter": "Swap a ubiquitous modern frustration (endless tangled tabs/cables/manuals) for a witty physical object in a sunlit everyday scene."
+    },
+    {
+      "element_id": "EL-DES-01",
+      "bucket": "design_factors",
+      "name": "Data-Driven Portrait Slicing (Bar-Chart Mask)",
+      "mechanism": "Slice a photograph into vertical architectural strips whose heights literally form a rising chart or timeline — merging illustration and infographic into one icon.",
+      "source_ad_ids": [
+        "dandad-sundaytimes-richlist"
+      ],
+      "originality_score": 98,
+      "how_to_recombine_for_viter": "Slice an editorial photograph or graphic motif into stepped vertical columns that visually depict clarity rising out of noise."
+    },
+    {
+      "element_id": "EL-DES-02",
+      "bucket": "design_factors",
+      "name": "Physical Frame Shred / Bleed Escape",
+      "mechanism": "Center a small framed artwork inside 75% pure gallery whitespace, then let the graphic punchline physically spill out below the bottom border of the frame.",
+      "source_ad_ids": [
+        "cannes-mcbanksy",
+        "anelis-manifest-teaser"
+      ],
+      "originality_score": 97,
+      "how_to_recombine_for_viter": "Use massive 60%+ coated-paper breathing room with a single sharp conceptual object that physically breaks out of its own border."
+    },
+    {
+      "element_id": "EL-DES-03",
+      "bucket": "design_factors",
+      "name": "Subject-Interlocking Giant Numerals / Type",
+      "mechanism": "Layer giant display characters behind AND in front of the photographic subject so the body/props physically weave through the typography.",
+      "source_ad_ids": [
+        "alef-shviro-2026",
+        "alef-ploni-posters-2026"
+      ],
+      "originality_score": 93,
+      "how_to_recombine_for_viter": "Weave oversized editorial serif headlines directly behind and over a tactile physical subject so type and image are inseparable."
+    },
+    {
+      "element_id": "EL-DES-04",
+      "bucket": "design_factors",
+      "name": "Dual-Surface Risograph / Samizdat Editorial Spread",
+      "mechanism": "Pair an unexpected tinted paper stock (mint, butter-cream, warm stone) with black-ink halftone engravings, punch-hole/marginalia markers, and crisp folio numbers.",
+      "source_ad_ids": [
+        "int-liza-collage-2025",
+        "int-atonal-sculptural"
+      ],
+      "originality_score": 92,
+      "how_to_recombine_for_viter": "Build an editorial broadsheet/poster grid with real margin annotations, hairline rules, and tactile offset-ink halftones."
+    },
+    {
+      "element_id": "EL-DES-05",
+      "bucket": "design_factors",
+      "name": "Full-Bleed Editorial Photo with Whisper Footer",
+      "mechanism": "Dedicate 92% of the page to a rich, narrative full-bleed photograph; anchor a tiny, razor-sharp 2-line serif punchline bottom-left and a restrained wordmark bottom-right.",
+      "source_ad_ids": [
+        "dandad-times-busy-year",
+        "anelis-th-interiors-1",
+        "anelis-era-spread"
+      ],
+      "originality_score": 94,
+      "how_to_recombine_for_viter": "Let the surreal visual gag carry the entire Mishpacha right-hand page, then whisper the Viter punchline and phone/URL in the bottom 10%."
+    },
+    {
+      "element_id": "EL-DES-06",
+      "bucket": "design_factors",
+      "name": "Hard-Shadow Modular Geometric Rhythm",
+      "mechanism": "Use repeating physical forms casting crisp 45-degree solid black graphic shadows across textured uncoated paper for hypnotic architectural contrast.",
+      "source_ad_ids": [
+        "int-atonal-sculptural",
+        "ptex-kerekes-2026"
+      ],
+      "originality_score": 90,
+      "how_to_recombine_for_viter": "Pair stark Bauhaus-inspired geometric shadow rhythm with warm editorial serif typography for an unmistakable Page-3 stop."
+    },
+    {
+      "element_id": "EL-TYP-01",
+      "bucket": "typography",
+      "name": "Roman Bold + Italic High-Contrast Serif Lockup",
+      "mechanism": "Lock a heavy upright editorial serif directly against an airy italic serif of the exact same size, separated by dotted hairline rules and centered micro-caps.",
+      "source_ad_ids": [
+        "dandad-sundaytimes-richlist",
+        "ptex-wissotzky-print",
+        "ptex-kerekes-2026"
+      ],
+      "originality_score": 94,
+      "how_to_recombine_for_viter": "Set Viter headlines with surgical Roman-vs-Italic tension (e.g. 'The hardest part of modern tech is *pretending* it is simple.')."
+    },
+    {
+      "element_id": "EL-TYP-02",
+      "bucket": "typography",
+      "name": "Physical 3D / Hand-Drawn Object Typography",
+      "mechanism": "Render key display words as physical wire-mounted cutouts, real graphite pencil strokes on heavy paper, or taped kraft-paper patches rather than flat digital overlays.",
+      "source_ad_ids": [
+        "dandad-havaianas-summer",
+        "cannes-vw-pencil",
+        "alef-alternative-milk-2026"
+      ],
+      "originality_score": 96,
+      "how_to_recombine_for_viter": "Integrate real hand-annotated editorial margin arrows, highlighter sweeps, or physical cut-paper labels directly into the typographic hierarchy."
+    },
+    {
+      "element_id": "EL-TYP-03",
+      "bucket": "typography",
+      "name": "Tight-Tracked Editorial Serif Question (<= 9 Words)",
+      "mechanism": "Set a 6-9 word conceptual question in -0.025em tracked bold display serif with generous 1.05 leading over a calm tonal field.",
+      "source_ad_ids": [
+        "anelis-era-billboard",
+        "anelis-manifest-teaser",
+        "ptex-gefen-print"
+      ],
+      "originality_score": 93,
+      "how_to_recombine_for_viter": "Open with a razor-sharp 6-8 word insider question that makes a business owner or household decision-maker smirk in recognition."
+    },
+    {
+      "element_id": "EL-TYP-04",
+      "bucket": "typography",
+      "name": "Asymmetric Marginalia & Vertical Captioning",
+      "mechanism": "Run rotated 90-degree figure captions (Fig. 01), folio numbers, and narrow side-column notes alongside bold display type to evoke a collector's monograph.",
+      "source_ad_ids": [
+        "int-liza-collage-2025",
+        "alef-ploni-posters-2026"
+      ],
+      "originality_score": 91,
+      "how_to_recombine_for_viter": "Label each part of a witty Viter visual diorama with crisp Fig. 1 / Fig. 2 museum-plate marginalia."
+    },
+    {
+      "element_id": "EL-TYP-05",
+      "bucket": "typography",
+      "name": "Oversized Cropped Display Type Behind Subject",
+      "mechanism": "Scale a single bold word or phrase to 180-260pt so it bleeds off the trim edges and passes physically behind a foreground cutout.",
+      "source_ad_ids": [
+        "alef-shviro-2026",
+        "alef-ploni-posters-2026"
+      ],
+      "originality_score": 95,
+      "how_to_recombine_for_viter": "Run a massive bleeding editorial wordmark or headline behind a surreal foreground prop so the reader completes the word in their mind."
+    },
+    {
+      "element_id": "EL-TYP-06",
+      "bucket": "typography",
+      "name": "Strikethrough / Red-Pencil Revision Typography",
+      "mechanism": "Visibly strike through a bloated tech buzzword or overcomplicated instruction in hand-drawn ink/highlighter and replace it in the margin with a 2-word human truth.",
+      "source_ad_ids": [
+        "cannes-stabilo-highlight",
+        "alef-alternative-milk-2026"
+      ],
+      "originality_score": 94,
+      "how_to_recombine_for_viter": "Cross out jargon with a tactile ink stroke and scribble the plain-English Viter reality."
+    },
+    {
+      "element_id": "EL-COP-01",
+      "bucket": "copy_mechanics",
+      "name": "Understated British/Editorial Deadpan Punchline",
+      "mechanism": "Pair an outrageously chaotic or surreal photograph with a calm, 6-word understatement ('It is going to be another busy year.').",
+      "source_ad_ids": [
+        "dandad-times-busy-year",
+        "anelis-th-interiors-1"
+      ],
+      "originality_score": 97,
+      "how_to_recombine_for_viter": "Show hilarious modern workflow chaos and land a deadpan 5-word reassurance: 'Or we could just set it up.'"
+    },
+    {
+      "element_id": "EL-COP-02",
+      "bucket": "copy_mechanics",
+      "name": "Two-Beat Cause-and-Effect Imperative",
+      "mechanism": "Four symmetrical words ('Stop one. Stop them all.') that turn a complex multi-layer system into one obvious lever.",
+      "source_ad_ids": [
+        "dandad-wwf-poachers",
+        "anelis-era-billboard"
+      ],
+      "originality_score": 93,
+      "how_to_recombine_for_viter": "Compress Viter's private 1-on-1 advisory into a crisp 2-beat truth: 'One afternoon. Your week back.'"
+    },
+    {
+      "element_id": "EL-COP-03",
+      "bucket": "copy_mechanics",
+      "name": "Zero-Word / Visual-Only Confidence",
+      "mechanism": "Let the physical visual metaphor carry 95% of the argument so body copy drops to <= 28 words of peer-to-peer clarity.",
+      "source_ad_ids": [
+        "cannes-mcbanksy",
+        "cannes-kitkat-2025",
+        "cannes-stabilo-highlight"
+      ],
+      "originality_score": 98,
+      "how_to_recombine_for_viter": "Never explain the joke in body copy; follow a 1-second visual gag with two calm sentences of real-consultancy substance."
+    },
+    {
+      "element_id": "EL-COP-04",
+      "bucket": "copy_mechanics",
+      "name": "Community-Native Dignity & Standards Cue",
+      "mechanism": "Signal elevated discernment ('For those with higher standards', 'Your partner. Since 1959.') without ever pandering, lecturing, or naming age.",
+      "source_ad_ids": [
+        "ptex-gefen-print",
+        "ptex-kerekes-2026",
+        "blmg-krm-rh-2026"
+      ],
+      "originality_score": 90,
+      "how_to_recombine_for_viter": "Speak peer-to-peer to accomplished readers who value mastery, privacy, and time — never mentioning age or talking down."
+    },
+    {
+      "element_id": "EL-COP-05",
+      "bucket": "copy_mechanics",
+      "name": "Conversational Question + Kraft-Tape Payoff",
+      "mechanism": "Ask an intimate everyday question at the top with a hand-drawn arrow pointing to the visual, then deliver a warm, grounded bottom-line truth.",
+      "source_ad_ids": [
+        "alef-alternative-milk-2026",
+        "anelis-th-interiors-2"
+      ],
+      "originality_score": 92,
+      "how_to_recombine_for_viter": "Use a cheeky, conversational top-margin question with a hand-drawn editorial arrow pointing straight at the absurd prop."
+    },
+    {
+      "element_id": "EL-COP-06",
+      "bucket": "copy_mechanics",
+      "name": "Paradoxical Rhetoric ('If you can't see X...')",
+      "mechanism": "Frame the outcome as the complete disappearance of friction — when craft is top-1%, the tool becomes invisible.",
+      "source_ad_ids": [
+        "anelis-era-billboard",
+        "anelis-manifest-teaser"
+      ],
+      "originality_score": 95,
+      "how_to_recombine_for_viter": "Position Viter's work as invisible fluency: the best tools are the ones you stop noticing because your day just runs."
+    },
+    {
+      "element_id": "EL-COL-01",
+      "bucket": "color_ink",
+      "name": "Archival B&W Photo + Single Neon Highlighter Pop",
+      "mechanism": "Keep 94% of the page in warm cream stock and silver-halide monochrome, then detonate one surgical stroke of electric highlighter yellow (#E8F024) or vermilion (#D63B27).",
+      "source_ad_ids": [
+        "cannes-stabilo-highlight",
+        "int-amsterdam-diorama-2026"
+      ],
+      "originality_score": 97,
+      "how_to_recombine_for_viter": "Pair coated newsprint/cream paper and monochrome film photography with a single surgical vermilion or highlighter-amber editorial mark."
+    },
+    {
+      "element_id": "EL-COL-02",
+      "bucket": "color_ink",
+      "name": "Warm Museum Cream + Deep Charcoal + Editorial Ink",
+      "mechanism": "Replace harsh digital #FFFFFF and #000000 with uncoated warm alabaster (#F4F1EA) and deep press-black (#181816) plus subtle paper fiber.",
+      "source_ad_ids": [
+        "dandad-sundaytimes-richlist",
+        "anelis-era-spread"
+      ],
+      "originality_score": 93,
+      "how_to_recombine_for_viter": "Use #F4F1EA warm archival stock + #171614 press charcoal as Viter's signature coated-magazine foundation."
+    },
+    {
+      "element_id": "EL-COL-03",
+      "bucket": "color_ink",
+      "name": "Tactile Studio Pastel + Matte Brass + Cobalt/Plum",
+      "mechanism": "Shoot physical miniature props against soft sage-olive or dusty-teal seamless backdrops with one unexpected saturated accent (plum #543082 or terracotta #C84B31).",
+      "source_ad_ids": [
+        "int-kylebean-tactile",
+        "dandad-havaianas-summer",
+        "ptex-wissotzky-print"
+      ],
+      "originality_score": 95,
+      "how_to_recombine_for_viter": "Give our tactile physical diorama ad a museum-grade olive-stone seamless backdrop with warm brass and deep plum/cobalt accents."
+    },
+    {
+      "element_id": "EL-COL-04",
+      "bucket": "color_ink",
+      "name": "Risograph Tinted Stock (Mint / Butter / Kraft) + Rich Black Ink",
+      "mechanism": "Print crisp black-ink illustrations and bold serif type directly onto a flat, unapologetically tinted editorial stock (#E9DEC7 butter-kraft or #CFE8C5 sage-mint).",
+      "source_ad_ids": [
+        "int-liza-collage-2025",
+        "alef-alternative-milk-2026"
+      ],
+      "originality_score": 94,
+      "how_to_recombine_for_viter": "Run an unmistakable offset-print poster on warm butter-ochre or sage-mint stock that physically pops against glossy Mishpacha ads."
+    },
+    {
+      "element_id": "EL-COL-05",
+      "bucket": "color_ink",
+      "name": "Overcast 35mm Documentary Film Grade",
+      "mechanism": "Muted slate-blue shadows, natural skin tones, soft highlight roll-off, and subtle 35mm Kodak Portra film grain — zero HDR saturation.",
+      "source_ad_ids": [
+        "dandad-times-busy-year",
+        "cannes-kitkat-2025",
+        "anelis-th-interiors-1"
+      ],
+      "originality_score": 96,
+      "how_to_recombine_for_viter": "Apply real 35mm film-grain + soft highlight roll-off in our print studio pipeline so every photograph feels shot on medium-format film."
+    },
+    {
+      "element_id": "EL-COL-06",
+      "bucket": "color_ink",
+      "name": "Gallery-White Void + Primary Signal Red/Yellow",
+      "mechanism": "Float a tiny primary-colored physical object inside a vast gallery-white field with soft natural cast shadows.",
+      "source_ad_ids": [
+        "cannes-mcbanksy",
+        "ptex-kerekes-2026"
+      ],
+      "originality_score": 92,
+      "how_to_recombine_for_viter": "Reserve high-contrast signal red (#C93322) strictly for micro editorial marks, stamps, or a single focal prop."
+    },
+    {
+      "element_id": "EL-DES-07",
+      "bucket": "design_factors",
+      "name": "Time-Stamped Session Ledger",
+      "mechanism": "A narrow left column holds plain time markers (Before, Hour 1, Hour 2...) in small tracked small caps, while each ruled row to its right carries a serif step title and one or two plain sentences. The reader sees the whole shape of a service, and its length, in one scan.",
+      "source_refs": [
+        "metic.studio what-you-get / how-it-works section (Mobbin)",
+        "OFF+BRAND numbered ruled list (Mobbin)"
+      ],
+      "originality_score": 90,
+      "how_to_recombine_for_viter": "Lay out the First Session as Before / Hour 1 / Hour 2 / Hour 3 / Within 48 hours, so a concrete schedule replaces any vague promise."
+    },
+    {
+      "element_id": "EL-DES-08",
+      "bucket": "design_factors",
+      "name": "Paired Ruled Lists Under Twin Serif Heads",
+      "mechanism": "Two equal columns, each opened by a serif section head and a hairline, each holding a short numbered list separated by thin rules. Deliverables and commitments sit side by side with equal weight and no cards, boxes, or icons.",
+      "source_refs": [
+        "metic.studio what-you-get / how-it-works section (Mobbin)"
+      ],
+      "originality_score": 88,
+      "how_to_recombine_for_viter": "'What you leave with' beside 'Privacy and discretion', so the offer and the discretion promise are read together."
+    },
+    {
+      "element_id": "EL-TYP-07",
+      "bucket": "typography",
+      "name": "Print Headline Carried Onto the Web Unchanged",
+      "mechanism": "The approved print headline keeps its exact line breaks, roman/italic two-beat structure, short divider rule, and optical italic alignment when it becomes the web hero, scaled fluidly. Print and web say the same sentence in the same voice.",
+      "source_refs": [
+        "Viter V3.1 Ad 02 (Ami Page 3, CTO PASS)",
+        "SSENSE editorial header (Mobbin)"
+      ],
+      "originality_score": 89,
+      "how_to_recombine_for_viter": "Use 'No class. No webinar. / One advisor, at your desk.' as the viter.ai/private hero so a reader arriving from the Ami ad lands on the same words."
+    },
+    {
+      "element_id": "EL-COP-07",
+      "bucket": "copy_mechanics",
+      "name": "Plain Text-Link Action, No Button",
+      "mechanism": "The single primary action is a text link with a 1px underline and a small arrow ('Arrange a first session'), set in the body sans. It reads as an invitation from an advisor, not a sales button.",
+      "source_refs": [
+        "Koto services section jump links (Mobbin)",
+        "Tempo advisory section (Mobbin)"
+      ],
+      "originality_score": 86,
+      "how_to_recombine_for_viter": "One action per view, phrased as arranging a session, never 'Sign up', 'Get started free', or 'Book now'."
+    },
+    {
+      "element_id": "EL-DES-09",
+      "bucket": "design_factors",
+      "name": "Restrained State-Change Micro-Interaction",
+      "mechanism": "Hover and focus change only what communicates state: the underline thickens from 1px to 2px and the arrow moves 4px, both in about 180ms ease-out. Nothing moves on scroll, nothing bounces, and prefers-reduced-motion turns all of it off.",
+      "source_refs": [
+        "Viter taste rubric Gate C5/C6"
+      ],
+      "originality_score": 85,
+      "how_to_recombine_for_viter": "Apply only to the one primary link and the masthead links; keep focus outlines visible at 2px."
+    },
+    {
+      "element_id": "EL-DES-10",
+      "bucket": "design_factors",
+      "name": "Advertorial Disclosure as a Quiet Running Head",
+      "mechanism": "A paid editorial page carries a small tracked uppercase label, 'Advertorial', at the top left above a hairline, with a plain section name at the top right. The label is a publication requirement, set as quietly as a magazine running head, not as a banner or a colored bar.",
+      "source_refs": [
+        "sosland-advertorial-best-practices",
+        "Viter commercial core v2 section 6.1"
+      ],
+      "originality_score": 82,
+      "how_to_recombine_for_viter": "Use on every advertorial page. Keep the label in the same sans as the footer, at least 9pt, charcoal on cream. Never replace it with a gradient bar or a fake magazine masthead."
+    },
+    {
+      "element_id": "EL-DES-11",
+      "bucket": "design_factors",
+      "name": "Two-Page Advertorial: Headline Page, Then the Session",
+      "mechanism": "The left page carries only the approved headline, an italic deck, and a short opening paragraph, with open paper below. The facing page explains the session block by block in a ruled side-rail ledger and signs once at the foot. A single page cannot hold both a display headline and the explanation without collision.",
+      "source_refs": [
+        "wanderlust-feature-spread",
+        "viter-v3.1-ad01"
+      ],
+      "originality_score": 86,
+      "how_to_recombine_for_viter": "When an approved display headline must stay at display size, give it its own page and move the explanation to the facing page. Put the contact block only at the end of the second page."
+    },
+    {
+      "element_id": "EL-TYP-08",
+      "bucket": "typography",
+      "name": "Italic Deck as the Article Standfirst",
+      "mechanism": "Under the headline, one or two sentences in the same serif italic, about half the headline size, state what the piece will explain. It bridges display type and body text without a second type family.",
+      "source_refs": [
+        "htsi-opener",
+        "wanderlust-feature-spread"
+      ],
+      "originality_score": 80,
+      "how_to_recombine_for_viter": "Use an approved subhead as the deck, unchanged, so the advertorial stays in the same voice as the Page 3 ads."
+    },
+    {
+      "element_id": "EL-COP-08",
+      "bucket": "copy_mechanics",
+      "name": "Course and Consultant Contrast, Then the Desk",
+      "mechanism": "Two short contrasts open the explanation: a course teaches a room on someone else's examples; a consultant leaves a report. The next sentence names the private practice and the papers already on the desk. No hype words, no outcome promise.",
+      "source_refs": [
+        "Viter commercial core v2 section 1"
+      ],
+      "originality_score": 84,
+      "how_to_recombine_for_viter": "Use as the opening paragraph of an advertorial or a leave-behind. Keep it under 70 words and follow it with the hour-by-hour account."
+    },
+    {
+      "element_id": "EL-TYP-09",
+      "bucket": "typography",
+      "name": "Centered Words-Only Serif on a Quiet Field",
+      "mechanism": "One serif headline, centered on the vertical axis, sits alone in a large empty field. There is no image, no box, and no second message. A small signature is placed low, at the edge or in a quiet footer, so the words carry the page.",
+      "source_refs": [
+        "The Economist, \"It's lonely at the top, but at least there's something to read\" (D&AD press advertising, 1991)"
+      ],
+      "originality_score": 88,
+      "how_to_recombine_for_viter": "Set an approved headline centered in EB Garamond on warm stock, with the signature footer as the only other element. Keep the field plain; do not add rules, ornaments, or a logo at the top."
+    },
+    {
+      "element_id": "EL-TYP-10",
+      "bucket": "typography",
+      "name": "Last Line in Italic as the Turn of the Sentence",
+      "mechanism": "The headline is broken so its final clause stands on its own line, set in the same serif italic at the same size. The italic marks where the sentence turns, from what the reader has to what the offer is, without a color change or a rule.",
+      "source_refs": [
+        "The Economist, \"It's lonely at the top, but at least there's something to read\" (D&AD, 1991): the sentence turns on 'but'",
+        "Viter V3.1 Ami ad: italic payoff line"
+      ],
+      "originality_score": 82,
+      "how_to_recombine_for_viter": "For headline #1, set 'Your correspondence, / documents, and accounts,' in roman and 'in one private session.' in italic. Use italic for the turn only, never for decoration."
+    },
+    {
+      "element_id": "EL-COP-09",
+      "bucket": "copy_mechanics",
+      "name": "Respect the Reader's Patience: a Longer Line, Set Calmly",
+      "mechanism": "The copy is longer than the usual short slogan, and the layout treats that length as a compliment: generous leading, wide margins, and no image competing for attention. The reader is assumed to read, not to be caught by a gimmick.",
+      "source_refs": [
+        "The Economist, 'Long Headlines' (D&AD writing for advertising, 2001)"
+      ],
+      "originality_score": 86,
+      "how_to_recombine_for_viter": "When an approved headline runs past nine words, do not shrink it or add a visual hook. Give it three balanced lines, large type, and open space, and let the plain statement do the work."
+    },
+    {
+      "element_id": "EL-DES-12",
+      "bucket": "design_factors",
+      "name": "The Medium Becomes the Image: a Form Printed in Its Own Material",
+      "mechanism": "The ad is made from the thing it talks about. The Trojan Fax prints plant pictures as fax-machine characters on ruled fax paper, so the channel is the picture. One consistent texture replaces photography.",
+      "source_refs": [
+        "IUCN x Fujifilm, 'The Trojan Fax', BETC Paris (Cannes Lions 2026 Print & Publishing Gold)"
+      ],
+      "originality_score": 91,
+      "how_to_recombine_for_viter": "For an advertorial or leave-behind, show correspondence, documents, and accounts as plainly set documents on paper, not as screens or glowing interfaces. Do not use fax or 'old' technology cues, which can read as age coding, and do not print a QR code unless asked."
+    },
+    {
+      "element_id": "EL-TYP-11",
+      "bucket": "typography",
+      "name": "Small-Print Attribution Under a Large Statement",
+      "mechanism": "A large line is followed by one tiny attribution set to the right, and the small print changes how the large line is read. The size gap between the two does the work.",
+      "source_refs": [
+        "The Economist, \"I never recommend The Economist.\" (D&AD Wood Pencil, 1990)"
+      ],
+      "originality_score": 80,
+      "how_to_recombine_for_viter": "Only with real, approved attribution. Never invent a quote or a speaker, and never use age, job loss, or embarrassment as the small-print joke, as the source ad does."
+    },
+    {
+      "element_id": "EL-DES-13",
+      "bucket": "design_factors",
+      "name": "Statement Page Facing an Explanation Page",
+      "mechanism": "On a double-page spread, the left page carries only a large statement and open space, and the facing right page carries the explanation, three short points, and the response details. The reader takes in the statement first, then turns attention across the fold for the facts.",
+      "source_refs": [
+        "Nevonim \"Between the Lines\" double-page ads by The Anelis Group, run in Ami and Mishpacha (https://theanelisgroup.com/portfolio-item/nevonim/)",
+        "Zos Hatorah magazine spread by The Anelis Group (https://theanelisgroup.com/portfolio-item/zos-hatorah/)"
+      ],
+      "originality_score": 82,
+      "how_to_recombine_for_viter": "Use for a spread or a wide web section: an approved headline alone on one side or above, and the approved session description and privacy commitments on the other. Keep the statement side free of lists."
+    },
+    {
+      "element_id": "EL-TYP-12",
+      "bucket": "typography",
+      "name": "One Phrase per Line, Stacked and Flush Left",
+      "mechanism": "A short statement is broken so each phrase sits on its own line, flush left, in heavy condensed capitals, with the lines almost touching. The stacked block reads as one shape before it is read as words.",
+      "source_refs": [
+        "Nevonim double-page ads by The Anelis Group (https://theanelisgroup.com/portfolio-item/nevonim/)"
+      ],
+      "originality_score": 74,
+      "how_to_recombine_for_viter": "Borrow the phrase-per-line break, not the heavy condensed capitals or the dark ground. For Viter, stack an approved headline in EB Garamond with open leading, and set the closing clause in italic."
+    },
+    {
+      "element_id": "EL-COP-10",
+      "bucket": "copy_mechanics",
+      "name": "Three Short Points, Each a Heading Plus Two Lines",
+      "mechanism": "The explanation side is split into three columns. Each has a small line icon, a two- or three-word heading, and two or three lines of plain text. The reader can scan the three headings without reading the paragraphs.",
+      "source_refs": [
+        "Nevonim double-page ads by The Anelis Group (https://theanelisgroup.com/portfolio-item/nevonim/)"
+      ],
+      "originality_score": 70,
+      "how_to_recombine_for_viter": "Use the three-part scan with approved copy only, such as the First Session, what the client leaves with, and privacy. Drop the icons; use a hairline or a short dash instead."
+    },
+    {
+      "element_id": "EL-DES-14",
+      "bucket": "design_factors",
+      "name": "Two-Page Rhythm: Display Title and Portrait, Then the Details Grid",
+      "mechanism": "The left page of the spread is a title page: a large stacked serif title, a portrait, and a short letter in two columns of small text. The right page is an information page: a kicker, a bold condensed heading, the date and place, and a grid of six small icon-and-label items, ending in one response line.",
+      "source_refs": [
+        "Zos Hatorah magazine spread by The Anelis Group (https://theanelisgroup.com/portfolio-item/zos-hatorah/)"
+      ],
+      "originality_score": 78,
+      "how_to_recombine_for_viter": "Keep the split between a quiet title page and an organized details page. Do not reuse the portrait, the fundraising copy, or the icon grid; Viter uses no portraits and no icons."
+    },
+    {
+      "element_id": "EL-DES-15",
+      "bucket": "design_factors",
+      "name": "Repeated Headline, Changing Second Line, Across a Series",
+      "mechanism": "Four ads in one campaign keep the same headline, logo position, and footer, and change only the black second line and the photograph. The repeated headline builds recognition, and the changed line gives each ad its own point.",
+      "source_refs": [
+        "Corner Office NYC ad campaign by The Anelis Group (https://theanelisgroup.com/portfolio-item/corner-office/)"
+      ],
+      "originality_score": 72,
+      "how_to_recombine_for_viter": "For a run of Viter ads or site sections, keep the wordmark, footer, and type system fixed and vary one approved headline or subhead. Each piece still needs its own compositional idea, so the series does not read as one template."
+    },
+    {
+      "element_id": "EL-COP-11",
+      "bucket": "copy_mechanics",
+      "name": "Hidden Second Reading Inside the Headline",
+      "mechanism": "The large headline reads as one sentence (\"I'm doing well. I don't need help.\"). Small bracketed asides set between its lines, {not} and {know how to tell you that I}, add a second sentence when read together: \"I'm not doing well. I don't know how to tell you that I need help.\" The facing page then asks \"Did you read between the lines? We did.\"",
+      "source_ad_ids": [
+        "anelis-nevonim-spread"
+      ],
+      "originality_score": 93,
+      "how_to_recombine_for_viter": "Only with copy Shaul approves: a large line in the client's or reader's voice, with a small quiet insertion that reveals what is really going on with their papers or accounts. The insertion must read naturally in sequence and never contradict an approved claim."
+    },
+    {
+      "element_id": "EL-TYP-13",
+      "bucket": "typography",
+      "name": "Small Bracketed Aside Between Giant Lines",
+      "mechanism": "The stacked headline leaves a wide gap between lines, and a short aside in small lowercase type sits in that gap, flush left, wrapped in curly brackets. The size gap is extreme, so the aside is found on a second look rather than read first.",
+      "source_ad_ids": [
+        "anelis-nevonim-spread"
+      ],
+      "originality_score": 88,
+      "how_to_recombine_for_viter": "In a stacked display headline, open the leading between two lines and set one short aside there at caption size. Keep it on the same left edge as the headline."
+    },
+    {
+      "element_id": "EL-COL-07",
+      "bucket": "color_ink",
+      "name": "Aside in a Tone Close to the Ground",
+      "mechanism": "On a deep teal ground (#00242C), the headline is lime (#A7BA00) and the hidden asides are a muted teal (about #4BA79A) only a few steps lighter than the ground. Low contrast keeps the second reading quiet without hiding it.",
+      "source_ad_ids": [
+        "anelis-nevonim-spread"
+      ],
+      "originality_score": 82,
+      "how_to_recombine_for_viter": "For any secondary line meant to be discovered, choose a tint of the background rather than a second bright color, and check that it stays legible in print at caption size."
+    },
+    {
+      "element_id": "EL-IMG-07",
+      "bucket": "image_direction",
+      "name": "Meaningful Object Cropped by the Page Corner",
+      "mechanism": "Torah scrolls, photographed from above on the page itself, are cut off by the top and right edges and cast real shadows on the paper. The object stands for the cause without a staged scene or a person posing.",
+      "source_ad_ids": [
+        "anelis-zos-hatorah-spread"
+      ],
+      "originality_score": 81,
+      "how_to_recombine_for_viter": "Photograph one real object tied to paperwork, such as a closed leather portfolio or a bound ledger, cropped by a corner with natural window light and shadow. No shiny hero object on a dark backdrop."
+    },
+    {
+      "element_id": "EL-TYP-14",
+      "bucket": "typography",
+      "name": "Tall Condensed Display Serif, Two Stacked Words",
+      "mechanism": "\"Zos Hatorah\" is set as two staggered lines of a tall, high-contrast condensed serif, centered near the top of the left page, with wide empty paper around it. The title behaves like a book title page.",
+      "source_ad_ids": [
+        "anelis-zos-hatorah-spread"
+      ],
+      "originality_score": 76,
+      "how_to_recombine_for_viter": "For a spread that opens like a book, set a short title in a tall condensed serif with staggered lines and generous space, and keep the details on the facing page."
+    },
+    {
+      "element_id": "EL-DES-16",
+      "bucket": "design_factors",
+      "name": "Response as a Fill-In Form",
+      "mechanism": "The call to act is written as a three-line checklist with bracket placeholders and dotted blanks, like fields on a form, set small at the bottom right beside a QR code. The response device matches the fax-paper world of the page.",
+      "source_ad_ids": [
+        "cannes-trojan-fax-2026"
+      ],
+      "originality_score": 84,
+      "how_to_recombine_for_viter": "Where a response line is needed, set it as a quiet form line in the page's own document language (for example a ruled line for a name or a date), not as a button or a banner. Keep the approved contact wording."
+    },
+    {
+      "element_id": "EL-COL-08",
+      "bucket": "color_ink",
+      "name": "One-Ink Page: Black Characters on Fax-White Paper",
+      "mechanism": "The whole page uses black and gray marks on near-white paper (#FFFFFD). Because image, headline, border and checklist share one ink, the page reads as a single printed artifact.",
+      "source_ad_ids": [
+        "cannes-trojan-fax-2026"
+      ],
+      "originality_score": 80,
+      "how_to_recombine_for_viter": "When the concept is a document, restrict the page to one ink plus the paper tone so every element looks made by the same process."
+    },
+    {
+      "element_id": "EL-COL-09",
+      "bucket": "color_ink",
+      "name": "Full-Bleed Saturated Field with White Serif Type",
+      "mechanism": "A words-only page is printed on a full red-orange field (about #AE1800) with white high-contrast serif type (#FFFFFD). The saturated ground gives the quiet centered headline presence without any image.",
+      "source_ad_ids": [
+        "dandad-economist-lonely-at-the-top"
+      ],
+      "originality_score": 85,
+      "how_to_recombine_for_viter": "As a companion to the cream words-only Viter ads, try one deep ink (navy or oxblood) with the approved headline in white serif and the small signature in the same white. Check it against the calm-page standard before proposing it."
+    },
+    {
+      "element_id": "EL-COP-12",
+      "bucket": "copy_mechanics",
+      "name": "Complaint Turned by \"But\" Into an Invitation",
+      "mechanism": "The sentence starts as a complaint the reader might share (\"It's lonely at the top,\") and turns at \"but at least\" into the reason to read. It flatters the reader by assuming where they stand.",
+      "source_ad_ids": [
+        "dandad-economist-lonely-at-the-top"
+      ],
+      "originality_score": 87,
+      "how_to_recombine_for_viter": "Study only. Viter headlines stay as approved; if a future approved line uses a turn, set the turn on its own line so the reader feels it."
+    },
+    {
+      "element_id": "EL-TYP-15",
+      "bucket": "typography",
+      "name": "Crossed-Out List in a Lighter Tint, One Plain Line Kept",
+      "mechanism": "Six lines of alternating heavy and thin capitals, in a lighter blue on the cobalt ground, are each struck through by a thin horizontal rule. One horizontal white band cuts across the page and carries the only unstruck line, \"TITLE WITHOUT STORIES.\" The eye reads the cancellations, then lands on the line that survives.",
+      "source_ad_ids": [
+        "anelis-infinity-land"
+      ],
+      "originality_score": 86,
+      "how_to_recombine_for_viter": "To show what a client no longer has to deal with, list those items in a tint close to the ground, strike each with a thin rule, and let one calm band hold the approved positioning line. Do not strike approved claims."
+    },
+    {
+      "element_id": "EL-DES-17",
+      "bucket": "design_factors",
+      "name": "White Band Across a Full-Color Type Field",
+      "mechanism": "A single white horizontal band crosses the cobalt page from edge to edge. It holds the logo, a founder credit, the positioning line and a slash-separated contact line, and it separates the struck list above from the last struck lines below.",
+      "source_ad_ids": [
+        "anelis-infinity-land"
+      ],
+      "originality_score": 80,
+      "how_to_recombine_for_viter": "On a full-ink typographic page, use one contrasting band as the signature and contact zone instead of a footer floating at the bottom."
+    },
+    {
+      "element_id": "EL-DES-18",
+      "bucket": "design_factors",
+      "name": "Setting Name, Plain Check Question, and a Write-In Line",
+      "mechanism": "Each privacy setting (memories, data usage, chat history) is a block: a short bold name, one sentence saying what the setting does, and the control on the right. Blocks follow one another down a single column.",
+      "source_ad_ids": [
+        "mobbin-pi-settings",
+        "mobbin-wise-notifications"
+      ],
+      "originality_score": 82,
+      "how_to_recombine_for_viter": "On a printed setup page, give each setting its name on the left, one plain question saying what to check on the right, and a labeled write-in line underneath for the setting the client chose. Replace on-screen toggles with the write-in line."
+    },
+    {
+      "element_id": "EL-DES-19",
+      "bucket": "design_factors",
+      "name": "Numbered Contents with a One-Line Description and Page Number",
+      "mechanism": "A contents spread lists each numbered section in large type with its page range set on the same line, far to the right, one entry under the next, on a plain ground.",
+      "source_ad_ids": [
+        "barbican-identity-guidelines"
+      ],
+      "originality_score": 78,
+      "how_to_recombine_for_viter": "Open a client booklet with a contents page: number, section name, one plain line describing it, and the page number aligned right, separated by hairlines."
+    },
+    {
+      "element_id": "EL-DES-20",
+      "bucket": "design_factors",
+      "name": "Signed Welcome Letter as the Opening Page",
+      "mechanism": "The kit opens with a letter: a one-word greeting, short paragraphs, a dash list of what the client receives, and a handwritten-style signature over the sender's name and title.",
+      "source_ad_ids": [
+        "citi-private-client-welcome-kit"
+      ],
+      "originality_score": 74,
+      "how_to_recombine_for_viter": "A client document can open with a short signed note from Shaul instead of a headline, if the wording is approved. Keep the signature real, never generated."
+    },
+    {
+      "element_id": "EL-COP-13",
+      "bucket": "copy_mechanics",
+      "name": "Setting Explained in One Everyday Sentence",
+      "mechanism": "Under each setting name sits one sentence in plain words, for example 'Choose a theme for Notion on this device' or 'Notifications about where your money is.'",
+      "source_ad_ids": [
+        "mobbin-notion-preferences",
+        "mobbin-wise-notifications"
+      ],
+      "originality_score": 76,
+      "how_to_recombine_for_viter": "Explain each privacy setting with one short question in everyday words, with no menu paths or product jargon, so the client can check it later without help."
+    },
+    {
+      "element_id": "EL-TYP-17",
+      "bucket": "typography",
+      "name": "Plain Document Title, Second Word in Italic",
+      "mechanism": "A booklet cover carries the document's plain name as its largest type, with the wordmark small above it and the approved headline smaller below.",
+      "source_ad_ids": [
+        "barbican-identity-guidelines"
+      ],
+      "originality_score": 72,
+      "how_to_recombine_for_viter": "On collateral the client keeps, let the plain document name ('Core Reference') be the display line, set the second word in italic, and place the approved headline beneath it at a smaller size."
+    },
+    {
+      "element_id": "EL-DES-21",
+      "bucket": "design_factors",
+      "name": "Asymmetric Stationery Margin & Right-Column Offset",
+      "mechanism": "Leaves the left side of the sheet largely open like private-office correspondence, anchoring secondary details or the turning clause in a disciplined right-hand column.",
+      "source_ad_ids": [
+        "rumpf-schmidt-tueshaus-letterhead"
+      ],
+      "originality_score": 84,
+      "how_to_recombine_for_viter": "Place the opening premise flush left in the upper field, then use a quiet vertical axis to leave an open left margin while setting the contrasting italic turn and subhead in the right column."
+    },
+    {
+      "element_id": "EL-DES-22",
+      "bucket": "design_factors",
+      "name": "Hairline Correspondence Axis & Margin Ticks",
+      "mechanism": "Uses a single ultra-thin structural rule—a hairline footer bracket or subtle fold-line margin ticks—to signal printed office stationery without enclosing the page in decorative boxes.",
+      "source_ad_ids": [
+        "rumpf-schmidt-tueshaus-letterhead"
+      ],
+      "originality_score": 79,
+      "how_to_recombine_for_viter": "Pair one horizontal dividing hairline with a quiet vertical axis rule in a restrained accent ink to organize a print ad like a formal memorandum or private-office letter."
+    },
+    {
+      "element_id": "EL-TYP-18",
+      "bucket": "typography",
+      "name": "Split-Axis Headline Turn (Roman Left, Italic Indented Right)",
+      "mechanism": "Separates a two-part statement across a horizontal and vertical step so the reader's eye physically moves from the premise on the left to the contrasting italic clause indented on the right.",
+      "source_ad_ids": [
+        "ellul-and-cruz-print",
+        "rumpf-schmidt-tueshaus-letterhead"
+      ],
+      "originality_score": 86,
+      "how_to_recombine_for_viter": "Set 'A private session / on your own work,' flush left in roman serif, then step right across a vertical hairline to set 'not another course.' on one unbroken italic line."
+    },
+    {
+      "element_id": "EL-TYP-19",
+      "bucket": "typography",
+      "name": "Tracked Serif Lockup Under a Single Restrained Rule",
+      "mechanism": "Establishes institutional permanence through wide-tracked serif capitals, a muted subtitle tier, and one minimal hairline—avoiding crests, shields, or literal icons.",
+      "source_ad_ids": [
+        "summit-rock-advisors-identity"
+      ],
+      "originality_score": 81,
+      "how_to_recombine_for_viter": "Keep the VITER / PRIVATE ADVISORY footer lockup strictly typographic under a clean hairline rule, relying on spacing and proportion rather than emblem graphics."
+    },
+    {
+      "element_id": "EL-COL-10",
+      "bucket": "color_psychology",
+      "name": "Warm Limestone Stock with Single Muted Accent Ink",
+      "mechanism": "Grounds the page in warm uncoated stone paper and press charcoal type, reserving one quiet secondary ink (deep oxblood or slate) for a single structural rule or metadata tier.",
+      "source_ad_ids": [
+        "ellul-and-cruz-print",
+        "summit-rock-advisors-identity"
+      ],
+      "originality_score": 82,
+      "how_to_recombine_for_viter": "Use warm stock (#F4F1EA) and press charcoal (#181816) for all copy, introducing one restrained letterpress accent ink (#6E2B23) solely on a thin structural axis rule."
+    },
+    {
+      "element_id": "EL-DES-23",
+      "bucket": "design_factors",
+      "name": "Full-Width Catalogue Index with Column Heads",
+      "mechanism": "Below an opening, a list runs the full width of the page as a catalogue: a header row names the columns (for example Time, Block, What happens) in small tracked capitals under a strong rule, and each entry is a row of three aligned columns separated by thin rules. Unlike a side ledger, the index is its own band under the headline, so the headline can be set large and editorially.",
+      "source_ad_ids": [
+        "waka-waka-index",
+        "locomotive-work-index",
+        "craft-recruitment-process"
+      ],
+      "originality_score": 84,
+      "how_to_recombine_for_viter": "Set the First Session block by block as a full-width index under the approved headline: time label, block name in serif, and one or two plain sentences of what happens."
+    },
+    {
+      "element_id": "EL-DES-24",
+      "bucket": "design_factors",
+      "name": "Editorial Opening: Large Headline Left, Subhead and One Action Right, Bottoms Aligned",
+      "mechanism": "The opening splits into a wide left column with the large serif headline and a narrow right column holding the subhead and a single text-link action, with the bottoms of both columns aligned. The reader gets the promise, the plain explanation, and the way to start in one glance, without a centred statement.",
+      "source_ad_ids": [
+        "locomotive-work-index",
+        "spacexai-interview-process"
+      ],
+      "originality_score": 80,
+      "how_to_recombine_for_viter": "Place approved headline #1 on the left and its approved subhead with 'Arrange a first session' on the right; stack them on tablet and mobile."
+    },
+    {
+      "element_id": "EL-TYP-20",
+      "bucket": "typography",
+      "name": "Catalogue Header Row in Small Tracked Capitals",
+      "mechanism": "A row of small, widely tracked capital labels sits between a strong top rule and a thin lower rule, naming what each column of an index holds. It makes a list read like a printed catalogue or timetable without adding numbers or decoration.",
+      "source_ad_ids": [
+        "waka-waka-index"
+      ],
+      "originality_score": 76,
+      "how_to_recombine_for_viter": "Head the session-plan index with TIME, BLOCK, WHAT HAPPENS in 13px tracked capitals; hide the header row on mobile where rows stack."
+    },
+    {
+      "element_id": "EL-COP-15",
+      "bucket": "copy_mechanics",
+      "name": "Plain Block Names Instead of Playful Step Names",
+      "mechanism": "Each step in a process is named by what actually happens in it ('Clean setup and privacy', 'A custom PDF') rather than by a metaphor or playful phrase ('Dig dig dig', 'Cross-pollination'). Plain names let a reader understand the process without reading the description.",
+      "source_ad_ids": [
+        "craft-recruitment-process",
+        "spacexai-interview-process"
+      ],
+      "originality_score": 74,
+      "how_to_recombine_for_viter": "Keep the passed block names from the private landing ledger; never rename session blocks with mood-based or clever titles."
+    },
+    {
+      "element_id": "EL-DES-25",
+      "bucket": "design_factors",
+      "name": "Typed Record Head: Label Column and Value Column",
+      "mechanism": "A block of ruled rows at the top of a document, each row with a small label on the left (Prepared for, Session date, From, To) and the typed value on the right in a second aligned column. It reads as a finished record written after the fact, unlike a form with handwriting lines.",
+      "source_ad_ids": [
+        "archx-site-visit-report"
+      ],
+      "originality_score": 80,
+      "how_to_recombine_for_viter": "Open the custom PDF cover and the follow-up note with a typed record head; leave client-specific values as clearly labeled blank rows, never as invented sample entries."
+    },
+    {
+      "element_id": "EL-DES-26",
+      "bucket": "design_factors",
+      "name": "Task Page Split: Numbered Steps Left, Framed Screenshot Right",
+      "mechanism": "A task page divides below its record head into a narrow left column of numbered step rows and a wider right column holding one plain framed area for a screenshot, with a short caption under the frame. The steps and the picture of the client's own screen are read side by side.",
+      "source_ad_ids": [
+        "archx-site-visit-report"
+      ],
+      "originality_score": 78,
+      "how_to_recombine_for_viter": "Use for each Hour 2 task page in the custom PDF; in the template, keep the frame empty with the caption 'Screenshot from your screen' and never draw a fake screenshot."
+    },
+    {
+      "element_id": "EL-DES-27",
+      "bucket": "design_factors",
+      "name": "Ruled Prompt Card with Title and Task Field",
+      "mechanism": "A thin-bordered card carries the card title on the left and a short labeled field for the task on the right, divided by one rule, with a label and ruled lines below for the exact wording. Several cards stacked on one page read as a small set of reference cards.",
+      "source_ad_ids": [
+        "arena-cards-paloma-kop",
+        "zoe-pignolet-authenticity-certificates"
+      ],
+      "originality_score": 79,
+      "how_to_recombine_for_viter": "Set one prompt card per Hour 2 task on the prompt cards page, with 'Exact wording that worked' above the ruled lines; keep one card per task page so counts agree."
+    },
+    {
+      "element_id": "EL-TYP-21",
+      "bucket": "typography",
+      "name": "Record Table with Small Tracked Column Heads",
+      "mechanism": "A table opens with a row of small, widely tracked capital column heads under a strong rule, and each following row is separated by a thin rule. Empty cells stay empty, so the table reads as a typed record waiting to be completed rather than a decorated form.",
+      "source_ad_ids": [
+        "archx-site-visit-report",
+        "art-et-decoration-delmas-invoice"
+      ],
+      "originality_score": 75,
+      "how_to_recombine_for_viter": "Use on the setup record for apps, accounts, devices, and settings chosen, with column heads such as APP OR ACCOUNT, DEVICE, WHAT WAS SET UP."
+    },
+    {
+      "element_id": "EL-COP-16",
+      "bucket": "copy_mechanics",
+      "name": "Plain Framed Area with a Plain Caption for Client Material",
+      "mechanism": "Where a client's own material will go, a template shows an empty framed area and a plain caption that says what belongs there ('Screenshot from your screen'), instead of a mock-up, sample text, or invented example that could be mistaken for a real client.",
+      "source_ad_ids": [
+        "zoe-pignolet-authenticity-certificates"
+      ],
+      "originality_score": 73,
+      "how_to_recombine_for_viter": "Use for screenshot areas and note areas in client kit templates; pair with labeled blank record rows for names, dates, and tasks."
+    },
+    {
+      "element_id": "EL-DES-28",
+      "bucket": "design_factors",
+      "name": "Low-Set Headline Block Above the Footer Rule",
+      "mechanism": "The headline, its second line, and the subhead sit in the lower part of the page, just above the footer rule, and the upper part of the page is left empty. The empty upper field makes the short statement feel deliberate rather than unfinished, and the block stays clear of the footer.",
+      "source_ad_ids": [
+        "richard-baringer-bertha-schaefer-gallery-poster",
+        "crystaluxe-letterhead"
+      ],
+      "originality_score": 84,
+      "how_to_recombine_for_viter": "Use for a later full-page ad when earlier ads already occupy the middle or the top. Keep the standard Viter footer and rule, and leave enough space between the subhead and the rule so the block does not collide with the signature."
+    },
+    {
+      "element_id": "EL-TYP-22",
+      "bucket": "typography",
+      "name": "Flush-Right Headline With an Italic Second Line Held on One Line",
+      "mechanism": "A two-line headline is set flush right. The first line is roman, the second line is italic, and the italic line is kept unbroken so the turn reads as one phrase. A short subhead below shares the same right edge.",
+      "source_ad_ids": [
+        "kunst-als-negation",
+        "crystaluxe-letterhead"
+      ],
+      "originality_score": 81,
+      "how_to_recombine_for_viter": "Use when the approved headline has a natural turn, as in 'Private advisory' then 'for households and offices.' Check the print PDF, not only the preview PNG, because the two renders can wrap differently."
+    },
+    {
+      "element_id": "EL-DES-29",
+      "bucket": "design_factors",
+      "name": "Words Pushed to the Edges of a Staged Blank Field",
+      "mechanism": "Small words of a title are placed at separate edges of the page, and the large blank between them is the composition. The blank is staged on purpose, not leftover space.",
+      "source_ad_ids": [
+        "kunst-als-negation"
+      ],
+      "originality_score": 86,
+      "how_to_recombine_for_viter": "Do not split an approved Viter headline into scattered words. Borrow only the idea that a large blank field can be the point of the page, and keep the approved headline intact as one block."
+    },
+    {
+      "element_id": "EL-DES-30",
+      "bucket": "design_factors",
+      "name": "Low Information Band Under a Large Upper Field",
+      "mechanism": "A large upper field, whether color or empty paper, holds the eye, and the name plus the practical details sit together in a low band along the bottom edge.",
+      "source_ad_ids": [
+        "richard-baringer-bertha-schaefer-gallery-poster"
+      ],
+      "originality_score": 79,
+      "how_to_recombine_for_viter": "Keep the low band in the existing Viter footer: wordmark left, response line right, one hairline above. Do not add a saturated color field, and do not use purple or blue."
+    },
+    {
+      "element_id": "EL-DES-31",
+      "bucket": "design_factors",
+      "name": "Two-Stage Asymmetric Deliverable Bands Separated by Strong Rules",
+      "mechanism": "Each deliverable stage occupies a full-width horizontal band separated by a 1.5px ink rule: the left zone (~36–40%) anchors the timing label, serif document title, and short lead sentence, while the right zone (~60–64%) lists the concrete contents separated by delicate internal hairlines.",
+      "source_ad_ids": [
+        "vitsoe-606-ruled-horizontal-bands",
+        "arena-about-quiet-stage-hierarchy"
+      ],
+      "originality_score": 88,
+      "how_to_recombine_for_viter": "Use for 'What you leave with' (Stage 1 at the session: pre-printed bound core reference; Stage 2 within 48 hours: custom PDF). Drop the bottom rule on the last band so it meets the footer rule cleanly without a double parallel line."
+    },
+    {
+      "element_id": "EL-DES-32",
+      "bucket": "design_factors",
+      "name": "Full-Width Stacked Headline Above a Subhead-Left / Action-Right Bar",
+      "mechanism": "A quiet tracked eyebrow sits above a wide two-line serif headline (roman first line, italic second line), followed by a single horizontal flex bar placing the subhead on the left and the sole primary text action on the right.",
+      "source_ad_ids": [
+        "area17-culture-stacked-opening-and-bands"
+      ],
+      "originality_score": 84,
+      "how_to_recombine_for_viter": "Gives a web section a distinct opening silhouette from centered statements (Pass 4), split side-by-side openings (Pass 7), and graphic-paired heroes (Pivot), while keeping one primary action and zero buttons or pills."
+    },
+    {
+      "element_id": "EL-TYP-23",
+      "bucket": "typography_craft",
+      "name": "Tracked Stage-and-Timing Label Above a Serif Document Title",
+      "mechanism": "A concise uppercase tracked label combining stage number and timing ('STAGE 1 · AT THE SESSION', 'STAGE 2 · WITHIN 48 HOURS') in dark ink sits directly above an EB Garamond document heading, making delivery sequence legible at a glance without timelines or icons.",
+      "source_ad_ids": [
+        "craig-mod-books-quiet-date-title-index",
+        "arena-about-quiet-stage-hierarchy"
+      ],
+      "originality_score": 82,
+      "how_to_recombine_for_viter": "Set in Familjen Grotesk 12px weight 500 at 0.14em tracking in dark ink (#1B1A17), never pale grey, with non-breaking spaces on the last two words so tablet widths never orphan a word."
+    },
+    {
+      "element_id": "EL-COP-17",
+      "bucket": "copywriting_tricks",
+      "name": "Plain Named Contents List Inside Each Deliverable Stage",
+      "mechanism": "Instead of abstract benefit bullets or SaaS feature grids, list every physical or digital sheet inside each deliverable by its plain noun name ('Setup pages', 'Private information card', 'Prompt cards', 'Follow-up note') paired with one factual sentence.",
+      "source_ad_ids": [
+        "vitsoe-606-ruled-horizontal-bands"
+      ],
+      "originality_score": 86,
+      "how_to_recombine_for_viter": "Pull item names and descriptions directly from Commercial Core §2.4 in second person with zero hype words, zero fabricated extras, and zero unconfirmed proposed add-ons."
+    },
+    {
+      "element_id": "EL-DES-33",
+      "bucket": "design_tricks",
+      "name": "Top-Edge Institutional Masthead Strip for Single-Sheet Leave-Behinds",
+      "mechanism": "A single baseline row at the top safe margin pairs the wordmark flush left with a compact uppercase tracked document identifier flush right, anchored by one crisp 1px horizontal rule. It identifies the practice and document immediately when tucked inside a referrer's folder without wasting vertical space on a banner.",
+      "source_ad_ids": [
+        "lorenz-bachmann-architect-stationery",
+        "sothebys-pentagram-print-collateral"
+      ],
+      "originality_score": 85,
+      "how_to_recombine_for_viter": "Set VITER in EB Garamond tracked uppercase flush left and 'PRIVATE ADVISORY · FIRST SESSION' in Familjen Grotesk 10–11px tracked uppercase flush right above a 1px press-charcoal rule on #F4F1EA stock."
+    },
+    {
+      "element_id": "EL-DES-34",
+      "bucket": "design_tricks",
+      "name": "Asymmetric Two-Column Single-Page Dossier Grid (Rail + Scope Column)",
+      "mechanism": "Divides a single Letter or A4 sheet below the opening statement into a narrower left rail (about 36–38% width) for sequence and governance commitments, and a wider right column (about 62–64% width) for scope and two-stage deliverables, separated by a crisp vertical hairline rule.",
+      "source_ad_ids": [
+        "swiss-uk-embassy-fact-brochure",
+        "edition-onepage-15-single-sheet"
+      ],
+      "originality_score": 87,
+      "how_to_recombine_for_viter": "Keeps a one-page referrer overview scannable in under 20 seconds while giving it a completely different silhouette from the bound handwritten Core Reference (Pass 5) and the 9-page Custom PDF (Pass 8)."
+    },
+    {
+      "element_id": "EL-TYP-24",
+      "bucket": "typography_craft",
+      "name": "Compact Numbered Schedule Block for One-Page Process Summaries",
+      "mechanism": "Lists a multi-hour session as stacked ruled rows with a short uppercase time/block label ('HOUR 1 · SETUP & PRIVACY') directly over two plain sentences of serif body copy, eliminating timelines, icons, and numbered circles.",
+      "source_ad_ids": [
+        "swiss-uk-embassy-fact-brochure",
+        "edition-onepage-15-single-sheet"
+      ],
+      "originality_score": 83,
+      "how_to_recombine_for_viter": "Use for the three-hour First Session cadence (15-minute intake call + Hours 1, 2, and 3) on a single leave-behind sheet so a wealth advisor or estate attorney can explain the session in 30 seconds."
+    },
+    {
+      "element_id": "EL-COP-18",
+      "bucket": "copywriting_tricks",
+      "name": "Referrer-Safe Non-Sales Scope & Discretion Clause",
+      "mechanism": "States explicitly what the advisor does not touch (no passwords, no bank logins, no investment or legal advice, no recording without written consent, no sharing with referrers without permission). This protects the referrer's reputation before a client ever calls.",
+      "source_ad_ids": [
+        "sothebys-pentagram-print-collateral",
+        "lorenz-bachmann-architect-stationery"
+      ],
+      "originality_score": 89,
+      "how_to_recombine_for_viter": "Place a dedicated 'Discretion & privacy' block in the left rail of the one-page referrer sheet using the exact commitments from Commercial Core §2.6 and §7.1, with zero testimonials or unapproved pricing."
+    },
+    {
+      "element_id": "EL-IMG-08",
+      "bucket": "image_direction",
+      "name": "Two-State Process Diptych (Mid-Gesture vs. Finished Artifact)",
+      "mechanism": "Pair two full-page print ads on identical surface geometry and lighting where Ad A captures a single restrained mid-action craft gesture (a hand swooping puree onto an empty matte ceramic plate) and Ad B shows the completed result on that same mark — turning convenience into quiet mastery.",
+      "source_ad_ids": [
+        "anelis-batyas-kitchen-no-plate"
+      ],
+      "originality_score": 91,
+      "how_to_recombine_for_viter": "Run a two-page or consecutive-issue Mishpacha/Ami pair where Page 1 shows a clean desk/notebook mid-thought (one crisp handwritten line on warm stock) and Page 2 shows the structured finished brief — proving calm execution without showing laptops or AI clichés."
+    },
+    {
+      "element_id": "EL-IMG-09",
+      "bucket": "image_direction",
+      "name": "Flanked Human-Tension Portrait Corridor",
+      "mechanism": "Place two unretouched portrait subjects on opposite outer edges of a horizontal or full-page frame with contrasting emotional expressions (solemn downward reflection on the left, warm direct gaze on the right), creating a natural dark-bokeh center corridor that holds a bold centered headline with zero scrim box.",
+      "source_ad_ids": [
+        "ptex-keren-hashviis-nothing"
+      ],
+      "originality_score": 88,
+      "how_to_recombine_for_viter": "For testimonial or community-impact print ads, flank an open center headline with two contrasting real-world states or portraits rather than a single centered stock smile, keeping the copy floating directly in the natural bokeh corridor."
+    },
+    {
+      "element_id": "EL-DES-35",
+      "bucket": "design_factors",
+      "name": "Structural Editorial Void as Proof of Absence",
+      "mechanism": "Preserve every surrounding publication cue (masthead, dateline, neighbor columns, rules, charts, paper fold) and leave the main 4-column editorial container literally blank unprinted stock under a single 5-word headline — turning missing ink itself into the visual hero.",
+      "source_ad_ids": [
+        "dandad-wsj-missing-articles"
+      ],
+      "originality_score": 98,
+      "how_to_recombine_for_viter": "Build an advertorial or full-page print ad that borrows a clean ruled dossier or schedule grid, then leaves the central block deliberately blank with one quiet line ('What your afternoon looks like once the noise is gone' or 'This space is what a clear week looks like')."
+    },
+    {
+      "element_id": "EL-DES-36",
+      "bucket": "design_factors",
+      "name": "Physical Pillar Stack + Dual-Tone Split Pill Footer (and Translucent Left Rail)",
+      "mechanism": "Replace dry bullet lists of program features with a literal physical stack of labeled 3D blocks topped by the outcome object (`blmg-aas-print-ad`), anchored by a two-color split pill footer (metric left, URL/action right); or float a 40% translucent parchment left column over a sunlit editorial scene (`blmg-masechta-succah-2026`) to hold bilingual Hebrew/English hierarchy cleanly.",
+      "source_ad_ids": [
+        "blmg-aas-print-ad",
+        "blmg-masechta-succah-2026"
+      ],
+      "originality_score": 84,
+      "how_to_recombine_for_viter": "For institutional or multi-stage service ads in Mishpacha/Ami, either render the 3–4 engagement pillars as a tactile architectural stack or use a clean 40% translucent cream rail over a warm architectural photograph so bilingual or structured copy never fights the photo."
+    },
+    {
+      "element_id": "EL-TYP-25",
+      "bucket": "typography",
+      "name": "Logo-Silhouette Word Substitution",
+      "mechanism": "Omit the brand name, logo, and product pack entirely; set an associated companion noun ('BREAD') in the brand's unmistakable proprietary typographic geometry (Heinz Keystone arch + 'ESTD 1869'). The viewer's brain supplies the brand name automatically, creating instant insider delight.",
+      "source_ad_ids": [
+        "dandad-heinz-it-has-to-be-bread"
+      ],
+      "originality_score": 97,
+      "how_to_recombine_for_viter": "In follow-up ads within an established campaign series, reuse the exact signature masthead/wordmark lockup geometry (tracked serif + hairline + small sub-label) but swap the brand name for the single outcome word the reader craves."
+    },
+    {
+      "element_id": "EL-TYP-26",
+      "bucket": "typography",
+      "name": "Micro-Badge Preposition Interrupt & Inline Brand-Glyph Space",
+      "mechanism": "Slow the reader's eye at the exact conceptual hinge of a heavy stacked headline by setting a short connector word inside a tiny contrasting ornament (script 'For' inside a tilted diamond hairline stamp in Keren HaShviis) or replacing a word space with a single geometric brand arrow (Adopt A Shadchan's cyan arrow between 'Building' and 'Toward').",
+      "source_ad_ids": [
+        "ptex-keren-hashviis-nothing",
+        "blmg-aas-print-ad"
+      ],
+      "originality_score": 87,
+      "how_to_recombine_for_viter": "When setting a 4- to 5-line stacked display headline on a glossy print page, give the pivot preposition ('for', 'without', 'before') a tiny italic or ruled micro-badge treatment so the reader pauses right before the punchline."
+    },
+    {
+      "element_id": "EL-COP-19",
+      "bucket": "copy_mechanics",
+      "name": "Moral-Paradox Gratitude Inversion",
+      "mechanism": "Praise a difficult discipline of restraint by framing it as an apparent contradiction ('WE OWE THEM EVERYTHING For DOING ABSOLUTELY NOTHING'). The surface paradox grabs attention in 0.5 seconds; the cultural/halachic resolution ('Shemittah') delivers immediate emotional respect.",
+      "source_ad_ids": [
+        "ptex-keren-hashviis-nothing"
+      ],
+      "originality_score": 95,
+      "how_to_recombine_for_viter": "Draft headline concepts that honor quiet restraint, patience, or subtraction rather than hustle ('The best work we did for them was what we refused to automate' / 'Paid in full for the meetings that never happened')."
+    },
+    {
+      "element_id": "EL-COP-20",
+      "bucket": "copy_mechanics",
+      "name": "Unsaccharine Two-Sentence Category Realism & 6-Word Deadpan Dedication",
+      "mechanism": "Cut through glossy-magazine platitudes with either a blunt, adult-to-adult two-sentence truth ('Ideas are easy. Real shidduchim aren't.' — BLMG) or a 6-word deadpan dedication paired with extreme 20/80 spatial asymmetry ('For those who don't respect distances.' — DDB VW).",
+      "source_ad_ids": [
+        "blmg-aas-print-ad",
+        "dandad-vw-distance"
+      ],
+      "originality_score": 92,
+      "how_to_recombine_for_viter": "Open body copy or subheads with a crisp 2-sentence realism check ('Demos are easy. Tuesday morning isn't.') or pair a single asymmetric visual with a 6-word deadpan dedication ('For principals who hate learning software.')."
+    },
+    {
+      "element_id": "EL-COL-11",
+      "bucket": "color_ink",
+      "name": "Full-Bleed Glossy Monochrome Product Field as Flat Ink",
+      "mechanism": "Shoot an extreme overhead macro of a single tactile product surface (glossy vermilion tomato soup with subtle specular ripples) so it reads from across the room as a flat Pantone color flood while rewarding close inspection with photographic depth — letting pure white type float directly on top.",
+      "source_ad_ids": [
+        "dandad-heinz-it-has-to-be-bread"
+      ],
+      "originality_score": 93,
+      "how_to_recombine_for_viter": "Use a full-bleed macro photograph of a tactile physical material (woven linen, dark walnut grain, heavy cotton rag paper, deep navy wool) as a monochrome ink field with crisp light serif type floated directly over the center."
+    },
+    {
+      "element_id": "EL-COL-12",
+      "bucket": "color_ink",
+      "name": "Deep Aubergine + Mint-Sage & Lavender Triadic Split",
+      "mechanism": "Escape the default Orthodox magazine palette (navy/gold and cream/burgundy) by grounding the full page in dark aubergine plum (#2A0E31) and punctuating structural callouts with matte mint-sage (#36B39A) and dusty lavender (#B88BD6) — retaining dark-luxury authority while standing out sharply in a Mishpacha/Ami flip-through.",
+      "source_ad_ids": [
+        "blmg-aas-print-ad"
+      ],
+      "originality_score": 86,
+      "how_to_recombine_for_viter": "Keep deep aubergine + sage/ivory as a validated alternative dark-luxury print palette for Orthodox glossy campaigns that need to stand apart from surrounding navy-and-gold gala ads."
+    }
+  ]
+}
